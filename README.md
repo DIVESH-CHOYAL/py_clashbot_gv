@@ -4,9 +4,29 @@
 
 # py-clash-bot
 
-An open-source automation tool for Clash Royale on Windows and macOS. Uses Android emulation and image recognition to automate battles, card upgrades, clan tasks, and other daily gameplay.
+![Platforms: Windows | macOS | Linux (Headless)](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20(Headless)-blue)
+![Python: 3.12](https://img.shields.io/badge/python-3.12-blue)
+![License: NC-CL-1.0](https://img.shields.io/badge/license-NC--CL--1.0-lightgrey)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2)](https://pyclashbot.app/discord/invite)
 
-[Join our Discord](https://pyclashbot.app/discord/invite) for support and updates.
+An open-source automation tool for Clash Royale on Windows, macOS, and headless Linux. Uses Android emulation and image recognition to automate battles, card upgrades, clan tasks, and other daily gameplay.
+
+## Table of Contents
+
+- [Prerequisites](#prerequisites)
+- [Features](#features)
+- [Setup](#setup)
+- [Demo](#demo)
+- [Troubleshooting](#troubleshooting)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Prerequisites
+
+- **OS:** Windows, macOS, or Linux (headless via ADB)
+- **Python (for source/headless installs):** `3.12` (`>=3.12.0,<3.13`, bundled in the Windows `.msi` and macOS `.dmg` installers)
+- **Emulator / Device:** MEmu `9.2.5.0`, BlueStacks 5, Google Play Games (Developer version), or an ADB-connected Android device
+- **Game State:** Clash Royale installed with game language set to **English**, tutorial completed, and a full deck equipped
 
 ## Features
 
@@ -95,7 +115,9 @@ the main menu with a full deck.
 
 ## Demo
 
-<img src="assets/demo-game.gif" width="49%" alt="Game Demo"/><img src="assets/demo-gui.png" width="49%" alt="GUI Demo"/>
+<img src="assets/demo-game.gif" width="49%" alt="Animated gameplay demo showing py-clash-bot automatically playing cards and battling in Clash Royale"/><img src="assets/demo-gui.png" width="49%" alt="Screenshot of the py-clash-bot desktop GUI showing emulator selection, job toggles, and session statistics"/>
+
+*Left: Automated Clash Royale battle gameplay using image recognition. Right: The py-clash-bot desktop interface with job configuration, emulator controls, and live win/loss session stats.*
 
 ## Troubleshooting
 

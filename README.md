@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/clash-royale-pixel-icon.jpg" width="128" alt="Clash Royale Pixel Icon"/>
+</p>
+
 # py-clash-bot
 
 An open-source automation tool for Clash Royale on Windows and macOS. Uses Android emulation and image recognition to automate battles, card upgrades, clan tasks, and other daily gameplay.
